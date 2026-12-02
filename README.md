@@ -1,6 +1,6 @@
 <div align="center">
 
-# SOURaj CHOWDHURY
+# SOURAJ CHOWDHURY
 ### Product Designer · CAD Designer · Visual Creator
 
 **I build, cut and design things people remember.**
