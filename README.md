@@ -6,8 +6,8 @@
 **I build, cut and design things people remember.**
 
 <p>
-  <a href="https://2418351000099-ship-it.github.io/souraj.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"></a>
-  <a href="mailto:sourajchowdhury331@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://2418351000099-ship-it.github.io/souraj.github.io/"><img src="https://img.shields.io/badge/Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit website"></a>
+  <a href="mailto:sourajchowdhury331@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14163D,55:2B52F5,100:E8734A&height=3" width="100%" alt="">
