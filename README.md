@@ -6,7 +6,7 @@
 **I build, cut and design things people remember.**
 
 <p>
-  <a href="https://souraj.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"></a>
+  <a href="https://2418351000099-ship-it.github.io/souraj.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"></a>
   <a href="mailto:sourajchowdhury331@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -55,7 +55,7 @@ A selection of projects from my portfolio:
 | **Destination** | Video | A travel-inspired visual story. |
 
 <p align="center">
-  <a href="https://souraj.github.io"><strong>Explore all projects on my portfolio →</strong></a>
+  <a href="https://2418351000099-ship-it.github.io/souraj.github.io"><strong>Explore all projects on my portfolio →</strong></a>
 </p>
 
 ## Services
@@ -75,7 +75,7 @@ A selection of projects from my portfolio:
 Have a product idea, a design brief or a project in mind? Let's make it happen.
 
 - **Email:** [sourajchowdhury331@gmail.com](mailto:sourajchowdhury331@gmail.com)
-- **Portfolio:** [souraj.github.io](https://souraj.github.io)
+- **Portfolio:** [2418351000099-ship-it.github.io/souraj.github.io](https://2418351000099-ship-it.github.io/souraj.github.io)
 - **GitHub:** [@2418351000099-ship-it](https://github.com/2418351000099-ship-it)
 
 <div align="center">
